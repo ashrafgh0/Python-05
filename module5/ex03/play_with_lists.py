@@ -12,3 +12,4 @@ new_set = set(new_list)
 
 print(original_list)
 print("{" + ", ".join(str(n) for n in dict.fromkeys(new_list)) + "}")
+
